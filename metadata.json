@@ -1,0 +1,8 @@
+{
+  "name": "Remix Happy Birthday Taiba!",
+  "description": "An interactive nocturnal celebration and birthday keepsake crafted for Taiba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
